@@ -1,0 +1,22 @@
+[project]
+name = "agent-x"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "google-api-python-client>=2.181.0",
+    "google-auth>=2.40.3",
+    "google-auth-oauthlib>=1.2.2",
+    "google-genai>=1.32.0",
+    "ipykernel>=6.30.1",
+    "jupyter>=1.1.1",
+    "langchain>=0.3.27",
+    "langchain-google-genai>=2.1.10",
+    "langgraph>=0.6.6",
+    "langgraph-checkpoint-sqlite>=2.0.11",
+    "pydantic>=2.11.7",
+    "python-dotenv>=1.1.1",
+    "reportlab>=4.4.3",
+    "requests>=2.32.5",
+]
