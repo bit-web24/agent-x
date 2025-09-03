@@ -13,7 +13,6 @@ from agent.memory import checkpoint_connection
 
 def should_continue(state: AgentState) -> str:
     last = state["messages"][-1]
-    print(">>>> LAST: ", last)
     if isinstance(last, AIMessage) and getattr(last, "tool_calls", None):
         return "tools"
     return END
@@ -45,7 +44,6 @@ async def build_agent():
     async def call_model(state: AgentState) -> AgentState:
         messages = state["messages"]
         response = await llm.ainvoke([SystemMessage(content=system_prompt)] + messages)
-        print(">>>> RESPONSE: ", response)
         state["messages"].append(response)
         return state
 

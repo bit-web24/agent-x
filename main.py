@@ -28,11 +28,11 @@ async def main():
 
     while True:
         try:
-            user = input("you> ").strip()
+            user = input("\nyou> ").strip()
             if not user:
                 continue
             if user.lower() in {"exit", "quit"}:
-                print("bye!")
+                print("\nbye!")
                 break
 
 
@@ -45,13 +45,13 @@ async def main():
 
             last = state["messages"][-1]
             if isinstance(last, AIMessage):
-                print("agent>", last.content)
+                print("\nagent>", last.content)
             else:
-                print("agent>", str(last))
+                print("\nagent>", str(last))
         except KeyboardInterrupt:
             print("\nInterrupted. Type 'quit' to exit.")
         except Exception as e:
-            print("Error:", e)
+            print("\nError:", e)
 
 
 if __name__ == "__main__":
