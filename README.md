@@ -41,3 +41,9 @@ reportlab>=4.2.2
 ## .env example
 
 GEMINI_API_KEY=YOUR_KEY_HERE
+
+# Commands
+
+```bash
+uv run fastmcp run fastmymcp.py:mcp --transport http --port 8000
+```
